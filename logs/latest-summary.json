@@ -1,15 +1,15 @@
 {
-  "run_timestamp_utc": "2026-12-22T04:26:17Z",
+  "run_timestamp_utc": "2026-12-22T11:57:31Z",
   "url": "https://server-sarvadrik.onrender.com/",
   "request_count": 500,
   "completed_count": 500,
-  "success_200": 0,
-  "non_200": 500,
-  "success_rate_percent": 0.0,
-  "avg_latency_ms": 17.79,
-  "min_latency_ms": 8,
-  "max_latency_ms": 427,
+  "success_200": 500,
+  "non_200": 0,
+  "success_rate_percent": 100.0,
+  "avg_latency_ms": 803.02,
+  "min_latency_ms": 102,
+  "max_latency_ms": 17148,
   "status_breakdown": {
-    "429": 500
+    "200": 500
   }
 }
